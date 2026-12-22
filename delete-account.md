@@ -1,0 +1,95 @@
+---
+title: Hesap ve veri silme · Account and data deletion
+permalink: /delete-account/
+---
+
+# Pillassist hesabını ve verilerini silme
+
+Son güncelleme: 23 Aralık 2026
+
+## Uygulamadan silme
+
+1. Pillassist'i aç ve **Profil** sekmesine git.
+2. **Hesap** bölümünde **Giriş Yöntemleri**'ne dokun.
+3. **Hesabımı Sil**'e dokun ve onayla.
+
+Giriş yapmadan (misafir olarak) kullandıysan, aynı yerden önce bir hesaba
+bağlan; bağlandığında bilgilerin korunur. Ardından **Hesabımı Sil**'i
+kullan.
+
+## Neler silinir?
+
+- Buluttaki tüm ilaçların, doz geçmişin, stok bilgilerin ve notların
+- Profillerin ve profil fotoğrafların
+- Aile çevren, üyeliklerin ve davet kodların
+- Bildirim jetonların
+- Hesabın (giriş bilgilerin)
+- Bu telefondaki tüm Pillassist bilgileri
+
+Silme hemen yapılır ve geri alınamaz. Bilgileri saklamak istersen önce
+uygulamadaki dışa aktarma özelliğini kullan.
+
+## Neler kalır?
+
+- Çökme raporları ve kullanım istatistikleri hesabınla eşleştirilmez;
+  Google'ın bu hizmetler için belirlediği süreler sonunda silinir.
+- Premium aldıysan satın alma kayıtları, yasal yükümlülükler gereği
+  Google Play, App Store ve RevenueCat'te kendi saklama sürelerine göre
+  tutulur. Aboneliğini Google Play veya App Store ayarlarından ayrıca
+  iptal etmen gerekir; hesabı silmek aboneliği durdurmaz.
+- Aile çevrenle paylaştığın bilgiler, hesabın silindiğinde onların
+  ekranından da kalkar.
+
+## Uygulamaya erişemiyorsan
+
+Silme talebi için kullanabileceğin e-posta adresi bu sayfaya
+eklenecektir.
+
+Ayrıntılar: [Gizlilik Politikası](../privacy/)
+
+---
+
+## English
+
+# Deleting your Pillassist account and data
+
+Last updated: 23 December 2026
+
+### Delete in the app
+
+1. Open Pillassist and go to the **Profile** tab.
+2. Under **Account**, tap **Sign-in Methods**.
+3. Tap **Delete My Account** and confirm.
+
+If you used the app without signing in (as a guest), first connect an
+account in the same place; your information is kept when you do. Then use
+**Delete My Account**.
+
+### What is deleted
+
+- All your medicines, dose history, stock and notes in the cloud
+- Your profiles and profile photos
+- Your family circle, memberships and invite codes
+- Your push tokens
+- Your account (sign-in details)
+- All Pillassist information on this phone
+
+Deletion happens at once and cannot be undone. To keep a copy, use the
+app's export feature first.
+
+### What is kept
+
+- Crash reports and usage statistics are not linked to your account; they
+  are deleted after the periods Google sets for those services.
+- If you bought Premium, purchase records are kept by Google Play, the App
+  Store and RevenueCat for their own retention periods, as the law
+  requires. Cancel the subscription separately in Google Play or App Store
+  settings; deleting your account does not stop it.
+- Anything you shared with your family circle disappears from their screens
+  too when your account is deleted.
+
+### If you can't use the app
+
+An email address for deletion requests will be added to this page.
+
+More: [Privacy Policy](../privacy/#english)
