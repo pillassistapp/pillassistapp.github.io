@@ -5,7 +5,7 @@ permalink: /delete-account/
 
 # Pillassist hesabını ve verilerini silme
 
-Son güncelleme: 23 Aralık 2026
+Son güncelleme: 25 Aralık 2026
 
 ## Uygulamadan silme
 
@@ -13,9 +13,10 @@ Son güncelleme: 23 Aralık 2026
 2. **Hesap** bölümünde **Giriş Yöntemleri**'ne dokun.
 3. **Hesabımı Sil**'e dokun ve onayla.
 
-Giriş yapmadan (misafir olarak) kullandıysan, aynı yerden önce bir hesaba
-bağlan; bağlandığında bilgilerin korunur. Ardından **Hesabımı Sil**'i
-kullan.
+Giriş yapmadan (misafir olarak) kullandıysan ilaç, doz ve profil bilgilerin
+bizim bulutumuza kopyalanmamıştır, telefonundadır. Silmek için uygulamayı
+telefonundan kaldır. Telefonunun kendi yedeği (Google veya iCloud) açıksa
+Pillassist'in oradaki kopyasını telefonunun yedek ayarlarından silebilirsin.
 
 ## Neler silinir?
 
@@ -53,7 +54,7 @@ Ayrıntılar: [Gizlilik Politikası](../privacy/)
 
 # Deleting your Pillassist account and data
 
-Last updated: 23 December 2026
+Last updated: 25 December 2026
 
 ### Delete in the app
 
@@ -61,9 +62,10 @@ Last updated: 23 December 2026
 2. Under **Account**, tap **Sign-in Methods**.
 3. Tap **Delete My Account** and confirm.
 
-If you used the app without signing in (as a guest), first connect an
-account in the same place; your information is kept when you do. Then use
-**Delete My Account**.
+If you used the app without signing in (as a guest), your medicine, dose and
+profile information was not copied to our cloud; it is on your phone. To
+delete it, uninstall the app. If your phone's own backup (Google or iCloud)
+is on, you can delete Pillassist's copy there in the phone's backup settings.
 
 ### What is deleted
 

@@ -72,16 +72,21 @@ durumu Google Play veya App Store ve RevenueCat üzerinden yürütülür.
 - Uygulamayı güvende tutmak, hataları bulmak ve düzeltmek
 - Uygulamanın nasıl kullanıldığını toplu olarak görüp geliştirmek
 
-Sağlık verilerini açık rızana dayanarak işleriz. Rızanı istediğin zaman,
-verilerini silerek geri alabilirsin (bkz. 7. bölüm). Bilgilerini satmayız
-ve reklam için kullanmayız.
+Sağlık verilerini açık rızana dayanarak işleriz. Uygulama bu rızayı ilk
+açılışta sorar; vermezsen sesli ekleme ve hesap kapalı kalır, uygulamanın
+geri kalanı çalışır. Rızanı istediğin zaman geri alabilirsin: hesabın yoksa
+uygulamadaki Profil › Gizlilik sayfasından, hesabın varsa hesabını silerek
+(bkz. 7. bölüm). Bilgilerini satmayız ve reklam için kullanmayız.
 
 ## 3. Bilgiler nerede saklanır?
 
 Bilgilerin önce cihazında saklanır ve uygulama internet olmadan da
-çalışır. İnternet bağlantısı olduğunda hesabına bağlı güvenli bir bulut
-alanına (Google Firebase: Cloud Firestore, Cloud Storage, Cloud Functions)
-kopyalanır. Firebase sunucuları Amerika Birleşik Devletleri'ndedir. Ses
+çalışır. Giriş yapmadan kullandığın sürece ilaç, doz ve profil bilgilerin
+bizim bulutumuza kopyalanmaz. Telefonunun kendi yedeği (Google veya iCloud)
+açıksa bu bilgiler senin o yedeğine girebilir; ona biz erişemeyiz. E-posta,
+Google veya Apple ile hesap açarsan ya da giriş yaparsan, cihazındaki bu
+bilgiler hesabına bağlı güvenli bir bulut alanına (Google Firebase: Cloud
+Firestore, Cloud Storage, Cloud Functions) kopyalanır. Firebase sunucuları Amerika Birleşik Devletleri'ndedir. Ses
 ElevenLabs'e, abonelik bilgileri RevenueCat'e gönderilir; bu hizmetlerin
 sunucuları da yurt dışında bulunabilir.
 
@@ -215,15 +220,22 @@ never reach us; RevenueCat receives no medication information.
 - To keep the app secure and find and fix errors
 - To see, in aggregate, how the app is used and improve it
 
-We process health data based on your explicit consent. You can withdraw it
-at any time by deleting your data (see section 7). We do not sell your
-information or use it for advertising.
+We process health data based on your explicit consent. The app asks for it
+on first launch; without it, voice entry and accounts stay off and the rest
+of the app works. You can withdraw it at any time: on the Profile › Privacy
+page in the app if you have no account, or by deleting your account if you
+have one (see section 7). We do not sell your information or use it for
+advertising.
 
 ### 3. Where it is stored
 
 Your information is stored on your device first, and the app works
-offline. When you are online it is copied to a secure cloud space tied to
-your account (Google Firebase: Cloud Firestore, Cloud Storage, Cloud
+offline. While you use the app without signing in, your medicine, dose and
+profile information is not copied to our cloud. If your phone's own backup
+(Google or iCloud) is on, it may be included in that backup of yours, which
+we cannot reach. If you open an account or sign in with email, Google or
+Apple, that information is copied from your device to a secure cloud space
+tied to your account (Google Firebase: Cloud Firestore, Cloud Storage, Cloud
 Functions), on servers in the United States. Voice goes to ElevenLabs and
 subscription data to RevenueCat, whose servers may also be outside your
 country.
