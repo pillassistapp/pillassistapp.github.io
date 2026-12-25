@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Pillassist Gizlilik Politikası
 
-Son güncelleme: 23 Aralık 2026
+Son güncelleme: 25 Aralık 2026
 
 Bu politika, Pillassist mobil uygulamasının (Android ve iOS) hangi
 bilgileri, neden ve nasıl işlediğini anlatır. Veri sorumlusu Pillassist'tir.
@@ -51,9 +51,10 @@ adı, doğru yazımını bulmak için sunucumuza gönderilir.
 - Çökme raporları (Firebase Crashlytics): hatanın oluştuğu kod yeri ve
   cihaz bilgisi. İlaç bilgilerini içermez.
 - Kullanım istatistikleri (Google Analytics for Firebase): hangi
-  ekranların ve seçeneklerin kullanıldığı, ilk açılışta verdiğin bazı
-  cevaplar (ör. uygulamayı kimin için kullandığın). İlaç adlarını içermez,
-  hesabınla eşleştirilmez. Reklam kimliği kullanılmaz.
+  ekranların ve seçeneklerin kullanıldığı, ilk açılışta verdiğin cevaplar
+  (uygulamayı kimin için ve neden kullandığın, yakınlık derecesi ve
+  belirtirsen yaş aralığı ile cinsiyet). İlaç adlarını içermez, hesabınla
+  eşleştirilmez. Reklam kimliği kullanılmaz.
 
 **Abonelik bilgileri.** Premium satın alırsan satın alma ve abonelik
 durumu Google Play veya App Store ve RevenueCat üzerinden yürütülür.
@@ -148,7 +149,7 @@ silebilirsin.
 
 # Pillassist Privacy Policy
 
-Last updated: 23 December 2026
+Last updated: 25 December 2026
 
 This policy explains what the Pillassist mobile app (Android and iOS)
 processes, why and how. The data controller is Pillassist.
@@ -193,8 +194,9 @@ sent to our server to find its correct spelling.
 - Crash reports (Firebase Crashlytics): where in the code an error
   happened and device details. They contain no medication information.
 - Usage statistics (Google Analytics for Firebase): which screens and
-  options are used and some answers from the first launch (e.g. who you use
-  the app for). They contain no medicine names and are not linked to your
+  options are used and your answers from the first launch (who you use the
+  app for and why, how you are related and, if you choose to say, age range
+  and gender). They contain no medicine names and are not linked to your
   account. No advertising ID is used.
 
 **Subscriptions.** If you buy Premium, purchases and subscription status go
