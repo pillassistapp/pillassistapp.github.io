@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Pillassist Gizlilik Politikası
 
-Son güncelleme: 25 Aralık 2026
+Son güncelleme: 26 Aralık 2026
 
 Bu politika, Pillassist mobil uygulamasının (Android ve iOS) hangi
 bilgileri, neden ve nasıl işlediğini anlatır. Veri sorumlusu Pillassist'tir.
@@ -52,9 +52,8 @@ adı, doğru yazımını bulmak için sunucumuza gönderilir.
   cihaz bilgisi. İlaç bilgilerini içermez.
 - Kullanım istatistikleri (Google Analytics for Firebase): hangi
   ekranların ve seçeneklerin kullanıldığı, ilk açılışta verdiğin cevaplar
-  (uygulamayı kimin için ve neden kullandığın, yakınlık derecesi ve
-  belirtirsen yaş aralığı ile cinsiyet). İlaç adlarını içermez, hesabınla
-  eşleştirilmez. Reklam kimliği kullanılmaz.
+  (uygulamayı kimin için ve neden kullandığın ve yakınlık derecesi). İlaç
+  adlarını içermez, hesabınla eşleştirilmez. Reklam kimliği kullanılmaz.
 
 **Abonelik bilgileri.** Premium satın alırsan satın alma ve abonelik
 durumu Google Play veya App Store ve RevenueCat üzerinden yürütülür.
@@ -72,9 +71,9 @@ durumu Google Play veya App Store ve RevenueCat üzerinden yürütülür.
 - Uygulamayı güvende tutmak, hataları bulmak ve düzeltmek
 - Uygulamanın nasıl kullanıldığını toplu olarak görüp geliştirmek
 
-Sağlık verilerini açık rızana dayanarak işleriz. Uygulama bu rızayı ilk
-açılışta sorar; vermezsen sesli ekleme ve hesap kapalı kalır, uygulamanın
-geri kalanı çalışır. Rızanı istediğin zaman geri alabilirsin: hesabın yoksa
+Sağlık verilerini açık rızana dayanarak işleriz. Uygulama bu rızayı sesle
+ilaç eklemek ya da hesap açmak istediğinde sorar; vermezsen sesli ekleme ve
+hesap kapalı kalır, uygulamanın geri kalanı çalışır. Rızanı istediğin zaman geri alabilirsin: hesabın yoksa
 uygulamadaki Profil › Gizlilik sayfasından, hesabın varsa hesabını silerek
 (bkz. 7. bölüm). Bilgilerini satmayız ve reklam için kullanmayız.
 
@@ -154,7 +153,7 @@ silebilirsin.
 
 # Pillassist Privacy Policy
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 This policy explains what the Pillassist mobile app (Android and iOS)
 processes, why and how. The data controller is Pillassist.
@@ -200,9 +199,8 @@ sent to our server to find its correct spelling.
   happened and device details. They contain no medication information.
 - Usage statistics (Google Analytics for Firebase): which screens and
   options are used and your answers from the first launch (who you use the
-  app for and why, how you are related and, if you choose to say, age range
-  and gender). They contain no medicine names and are not linked to your
-  account. No advertising ID is used.
+  app for and why, and how you are related). They contain no medicine names
+  and are not linked to your account. No advertising ID is used.
 
 **Subscriptions.** If you buy Premium, purchases and subscription status go
 through Google Play or the App Store and RevenueCat. Your payment details
@@ -221,8 +219,8 @@ never reach us; RevenueCat receives no medication information.
 - To see, in aggregate, how the app is used and improve it
 
 We process health data based on your explicit consent. The app asks for it
-on first launch; without it, voice entry and accounts stay off and the rest
-of the app works. You can withdraw it at any time: on the Profile › Privacy
+when you want to add a medicine by voice or open an account; without it,
+voice entry and accounts stay off and the rest of the app works. You can withdraw it at any time: on the Profile › Privacy
 page in the app if you have no account, or by deleting your account if you
 have one (see section 7). We do not sell your information or use it for
 advertising.
