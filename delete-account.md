@@ -18,7 +18,13 @@ bizim bulutumuza kopyalanmamıştır, telefonundadır. Silmek için uygulamayı
 telefonundan kaldır. Telefonunun kendi yedeği (Google veya iCloud) açıksa
 Pillassist'in oradaki kopyasını telefonunun yedek ayarlarından silebilirsin.
 
-## Neler silinir?
+## Hesabını silmeden bazı verileri silme
+
+Bir ilacı uygulamadaki **İlaçlarım** ekranından silebilirsin; ilaçla
+birlikte doz geçmişi de telefonundan ve hesabının yedeğinden silinir.
+Başka bir verinin silinmesini istersen aşağıdaki adrese yaz.
+
+## Hesabını silince neler silinir?
 
 - Buluttaki tüm ilaçların, doz geçmişin, stok bilgilerin ve notların
 - Profillerin ve profil fotoğrafların
@@ -70,7 +76,13 @@ profile information was not copied to our cloud; it is on your phone. To
 delete it, uninstall the app. If your phone's own backup (Google or iCloud)
 is on, you can delete Pillassist's copy there in the phone's backup settings.
 
-### What is deleted
+### Delete some data without deleting your account
+
+You can delete a medicine in the app under **My Medicines**; its dose history
+is deleted with it, from your phone and from your account's backup. To have
+other data deleted, write to the address below.
+
+### What is deleted with your account
 
 - All your medicines, dose history, stock and notes in the cloud
 - Your profiles and profile photos

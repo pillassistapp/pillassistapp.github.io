@@ -54,6 +54,8 @@ adı, doğru yazımını bulmak için sunucumuza gönderilir.
   ekranların ve seçeneklerin kullanıldığı, ilk açılışta verdiğin cevaplar
   (uygulamayı kimin için ve neden kullandığın ve yakınlık derecesi). İlaç
   adlarını içermez, hesabınla eşleştirilmez. Reklam kimliği kullanılmaz.
+  Google, IP adresinden yaklaşık konumunu (ör. ülke veya şehir) çıkarır;
+  uygulama telefonunun konumuna erişmez.
 
 **Abonelik bilgileri.** Premium satın alırsan satın alma ve abonelik
 durumu Google Play veya App Store ve RevenueCat üzerinden yürütülür.
@@ -201,7 +203,9 @@ sent to our server to find its correct spelling.
 - Usage statistics (Google Analytics for Firebase): which screens and
   options are used and your answers from the first launch (who you use the
   app for and why, and how you are related). They contain no medicine names
-  and are not linked to your account. No advertising ID is used.
+  and are not linked to your account. No advertising ID is used. Google
+  derives your approximate location (e.g. country or city) from the IP
+  address; the app does not access your phone's location.
 
 **Subscriptions.** If you buy Premium, purchases and subscription status go
 through Google Play or the App Store and RevenueCat. Your payment details
