@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Pillassist Gizlilik Politikası
 
-Son güncelleme: 26 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
 Bu politika, Pillassist mobil uygulamasının (Android ve iOS) hangi
 bilgileri, neden ve nasıl işlediğini anlatır. Veri sorumlusu Pillassist'tir.
@@ -143,9 +143,10 @@ Bu politikayı değiştirirsek güncel hâlini bu sayfada yayınlar ve
 
 ## 10. İletişim
 
-Veri taleplerin için kullanabileceğin e-posta adresi bu sayfaya
-eklenecektir. O zamana kadar bilgilerini uygulama içinden düzeltebilir ve
-silebilirsin.
+Soruların ve veri taleplerin için bize yazabilirsin:
+[pillassist.support@gmail.com](mailto:pillassist.support@gmail.com)
+
+Bilgilerini uygulama içinden de düzeltebilir ve silebilirsin.
 
 ---
 
@@ -153,7 +154,7 @@ silebilirsin.
 
 # Pillassist Privacy Policy
 
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 This policy explains what the Pillassist mobile app (Android and iOS)
 processes, why and how. The data controller is Pillassist.
@@ -289,5 +290,7 @@ update the "Last updated" date.
 
 ### 10. Contact
 
-An email address for data requests will be added to this page. Until then,
-you can correct and delete your information in the app.
+Write to us with questions or data requests:
+[pillassist.support@gmail.com](mailto:pillassist.support@gmail.com)
+
+You can also correct and delete your information in the app.

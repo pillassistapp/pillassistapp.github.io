@@ -5,7 +5,7 @@ permalink: /delete-account/
 
 # Pillassist hesabını ve verilerini silme
 
-Son güncelleme: 25 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
 ## Uygulamadan silme
 
@@ -43,8 +43,11 @@ uygulamadaki dışa aktarma özelliğini kullan.
 
 ## Uygulamaya erişemiyorsan
 
-Silme talebi için kullanabileceğin e-posta adresi bu sayfaya
-eklenecektir.
+Silme talebini şu adrese yaz:
+[pillassist.support@gmail.com](mailto:pillassist.support@gmail.com)
+
+Hesabın sana ait olduğunu anlayabilmemiz için, uygulamaya giriş yaptığın
+e-posta adresinden yaz. Şifreni gönderme.
 
 Ayrıntılar: [Gizlilik Politikası](../privacy/)
 
@@ -54,7 +57,7 @@ Ayrıntılar: [Gizlilik Politikası](../privacy/)
 
 # Deleting your Pillassist account and data
 
-Last updated: 25 December 2026
+Last updated: 27 December 2026
 
 ### Delete in the app
 
@@ -92,6 +95,10 @@ app's export feature first.
 
 ### If you can't use the app
 
-An email address for deletion requests will be added to this page.
+Send your deletion request to:
+[pillassist.support@gmail.com](mailto:pillassist.support@gmail.com)
+
+Write from the email address you sign in to the app with, so that we can
+tell the account is yours. Do not send your password.
 
 More: [Privacy Policy](../privacy/#english)
